@@ -18,8 +18,8 @@ importers:
         specifier: ^14.6.15
         version: 14.6.15(@testing-library/dom@10.4.2)
       axios:
-        specifier: ^1.22.0
-        version: 1.22.0(debug@4.3.7(supports-color@8.1.1))(supports-color@8.1.1)
+        specifier: ^1.23.0
+        version: 1.23.0(debug@4.3.7(supports-color@8.1.1))(supports-color@8.1.1)
       bootstrap:
         specifier: ^5.3.9
         version: 5.3.9(@popperjs/core@2.11.8)
@@ -1662,8 +1662,8 @@ packages:
     resolution: {integrity: sha512-RE3mdQ7P3FRSe7eqCWoeQ/Z9QXrtniSjp1wUjt5nRC3WIpz5rSCve6o3fsZ2aCpJtrZjSZgjwXAoTO5k4tEI0w==}
     engines: {node: '>=4'}
 
-  axios@1.22.0:
-    resolution: {integrity: sha512-lVasoE0YvI6ep7jo1dAsukB7lV6VO7uqQZv03ylIc4g7Y2Vamnl0Fim+EBPgp24gUPgqbDXRAMvynAW4KK119g==}
+  axios@1.23.0:
+    resolution: {integrity: sha512-S/cGPf+AbgUwF3JU0/oGMEcYCKIcO7srHhHN+Y72g1cP/3pk/S0a7jF8plEXjc+d4QxmTshmK3m7tvSYnEYuCQ==}
 
   axobject-query@4.1.0:
     resolution: {integrity: sha512-qIj0G9wZbMGNLjLmg1PT6v2mE9AH2zlnADJD/2tC6E00hgmhUOfEB6greHPAfLRSufHqROIUTkw6E+M3lH0PTQ==}
@@ -7587,7 +7587,7 @@ snapshots:
 
   axe-core@4.10.2: {}
 
-  axios@1.22.0(debug@4.3.7(supports-color@8.1.1))(supports-color@8.1.1):
+  axios@1.23.0(debug@4.3.7(supports-color@8.1.1))(supports-color@8.1.1):
     dependencies:
       follow-redirects: 1.16.2(debug@4.3.7(supports-color@8.1.1))
       form-data: 4.0.6
